@@ -51,7 +51,7 @@
     "sin": "github:pauchiner/sinjs#0980fee46eeb30ffa9955b526bb552582d8390c2",
     "rollup": "4.43.0",
     "typescript": "5.8.3",
-    "vite": "6.3.5",
+    "vite": "6.3.6",
     "vitest": "3.2.3"
   }
 }
